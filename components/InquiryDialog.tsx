@@ -59,7 +59,7 @@ export function InquiryDialog({ photos, defaultPhoto }: { photos: Record<string,
       {/* Rendered on first use, so pages do not carry a second copy of the form. */}
       {request && (
         <div className="lg:grid lg:grid-cols-[21rem_1fr]">
-          <div className="relative isolate flex flex-col justify-end overflow-hidden border-b-[3px] border-gold bg-forest-deep px-5 pt-5 pb-4 text-white sm:px-6 lg:border-r-[3px] lg:border-b-0 lg:p-7">
+          <div className="relative isolate flex flex-col justify-end overflow-hidden border-b-[3px] border-gold bg-forest-deep px-4 py-3.5 text-white sm:py-5 sm:px-6 lg:border-r-[3px] lg:border-b-0 lg:p-7">
             <Image
               src={photos[title ?? ""] ?? defaultPhoto}
               alt=""
@@ -68,10 +68,10 @@ export function InquiryDialog({ photos, defaultPhoto }: { photos: Record<string,
               className="-z-20 object-cover"
             />
             <div className="absolute inset-0 -z-10 bg-forest-deep/75 lg:bg-transparent lg:bg-linear-to-t lg:from-forest-deep lg:via-forest-deep/85 lg:via-50% lg:to-forest-deep/10" />
-            <h2 id="inquiry-dialog-title" ref={titleRef} tabIndex={-1} className="pr-12 text-[1.6rem] text-white outline-none lg:pr-0 lg:text-3xl">
+            <h2 id="inquiry-dialog-title" ref={titleRef} tabIndex={-1} className="flex min-h-11 items-center pr-12 text-[clamp(1.1rem,5.3vw,1.6rem)] text-white lg:block lg:min-h-0 outline-none lg:pr-0 lg:text-3xl">
               {title ?? "Plan your Kashmir trip"}
             </h2>
-            <p className="mt-1 leading-snug text-white/95 lg:mt-2">Tell us your plans. Your trip is built around you.</p>
+            <p className="leading-snug text-white/95 max-sm:hidden lg:mt-2">Tell us your plans. Your trip is built around you.</p>
             <ol className="mt-5 hidden gap-3 lg:grid">
               {steps.map((step, i) => (
                 <li key={step} className="flex items-center gap-3 leading-snug">
@@ -86,7 +86,7 @@ export function InquiryDialog({ photos, defaultPhoto }: { photos: Record<string,
               <Phone size={18} aria-hidden="true" className="text-gold-light" /> {siteConfig.phone.display}
             </a>
           </div>
-          <div className="p-5 sm:p-6 lg:p-8 lg:pt-7">
+          <div className="p-4 sm:p-6 lg:p-8 lg:pt-7">
             <p className="mb-5 hidden pr-12 font-display text-2xl text-forest lg:block">Send an inquiry</p>
             {/* Details typed so far are kept if the popup is closed and reopened for the same package. */}
             <InquiryForm key={title ?? "general"} compact defaultPackage={title} />
@@ -95,7 +95,7 @@ export function InquiryDialog({ photos, defaultPhoto }: { photos: Record<string,
             type="button"
             onClick={close}
             aria-label="Close inquiry form"
-            className="absolute top-3.5 right-3.5 z-20 grid size-11 cursor-pointer place-items-center rounded-full border border-white/50 bg-forest-deep/60 text-white transition-colors hover:bg-gold hover:text-forest-deep lg:border-forest/15 lg:bg-beige/70 lg:text-forest"
+            className="absolute top-3.5 right-3 z-20 sm:right-3.5 grid size-11 cursor-pointer place-items-center rounded-full border border-white/50 bg-forest-deep/60 text-white transition-colors hover:bg-gold hover:text-forest-deep lg:border-forest/15 lg:bg-beige/70 lg:text-forest"
           >
             <X size={20} aria-hidden="true" />
           </button>

@@ -16,6 +16,7 @@ function Field({
   error,
   optional,
   className = "",
+  compact,
   children,
 }: {
   id: string;
@@ -24,16 +25,18 @@ function Field({
   error?: string;
   optional?: boolean;
   className?: string;
+  /** On phones: smaller label and no icon, so two fields fit side by side. */
+  compact?: boolean;
   children: ReactNode;
 }) {
   return (
-    <div className={className}>
-      <label htmlFor={id} className="mb-1.5 block text-[0.95rem] font-semibold">
+    <div className={`min-w-0 ${className}`}>
+      <label htmlFor={id} className={`block font-semibold ${compact ? "mb-1 text-sm whitespace-nowrap sm:mb-1.5 sm:text-[0.95rem]" : "mb-1.5 text-[0.95rem]"}`}>
         {label}
-        {optional && <span className="font-normal text-ink-soft"> (optional)</span>}
+        {optional && <span className={`font-normal text-ink-soft ${compact ? "max-xs:hidden" : ""}`}> (optional)</span>}
       </label>
       <div className="relative">
-        <Icon size={19} aria-hidden="true" className="pointer-events-none absolute top-3.5 left-3.5 z-10 text-gold-ink" />
+        <Icon size={19} aria-hidden="true" className={`pointer-events-none absolute top-3.5 left-3.5 z-10 text-gold-ink${compact ? " max-sm:hidden" : ""}`} />
         {children}
       </div>
       {error && (
@@ -70,14 +73,16 @@ export function InquiryForm({
     if (errors[name]) setErrors((current) => ({ ...current, [name]: undefined }));
     if (status !== "sending") setStatus("idle");
   };
+  const fieldClass = `field field-icon ${compact ? "max-sm:min-h-11 max-sm:px-3 max-sm:py-2 max-xs:px-1.5" : ""}`;
   const attrs = (name: keyof Inquiry) => ({
     id: `${uid}-${name}`,
     name,
     "aria-invalid": errors[name] ? true : undefined,
     "aria-describedby": errors[name] ? `${uid}-${name}-error` : undefined,
     onChange: () => edited(name),
-    className: "field field-icon",
+    className: fieldClass,
   });
+  const wide = compact ? "col-span-2" : "sm:col-span-2";
   const step = (by: 1 | -1) => {
     setTravellers((value) => String(Math.min(100, Math.max(1, (Number.parseInt(value, 10) || 0) + by))));
     edited("travellers");
@@ -147,17 +152,17 @@ export function InquiryForm({
     "grid size-9 cursor-pointer place-items-center rounded-lg bg-beige/70 text-forest transition-colors hover:bg-gold disabled:cursor-default disabled:opacity-40";
 
   return (
-    <form onSubmit={onSubmit} noValidate className="grid gap-4 sm:grid-cols-2">
-      <Field id={`${uid}-fullName`} label="Full name" icon={User} error={errors.fullName}>
+    <form onSubmit={onSubmit} noValidate className={`grid sm:grid-cols-2 sm:gap-4 ${compact ? "grid-cols-2 gap-3" : "gap-4"}`}>
+      <Field compact={compact} id={`${uid}-fullName`} label="Full name" icon={User} error={errors.fullName}>
         <input {...attrs("fullName")} type="text" autoComplete="name" required maxLength={100} placeholder="Your name" />
       </Field>
-      <Field id={`${uid}-mobile`} label="Mobile number" icon={Phone} error={errors.mobile}>
-        <input {...attrs("mobile")} type="tel" autoComplete="tel" inputMode="tel" required maxLength={24} placeholder="With WhatsApp, if you use it" />
+      <Field compact={compact} id={`${uid}-mobile`} label="Mobile number" icon={Phone} error={errors.mobile}>
+        <input {...attrs("mobile")} type="tel" autoComplete="tel" inputMode="tel" required maxLength={24} placeholder={compact ? "Your number" : "With WhatsApp, if you use it"} />
       </Field>
-      <Field id={`${uid}-travelDate`} label="Travel date" icon={CalendarDays} optional error={errors.travelDate}>
+      <Field compact={compact} id={`${uid}-travelDate`} label="Travel date" icon={CalendarDays} optional error={errors.travelDate}>
         <input {...attrs("travelDate")} type="date" />
       </Field>
-      <Field id={`${uid}-travellers`} label="Number of travellers" icon={Users} error={errors.travellers}>
+      <Field compact={compact} id={`${uid}-travellers`} label={compact ? "Travellers" : "Number of travellers"} icon={Users} error={errors.travellers}>
         <input
           {...attrs("travellers")}
           type="number"
@@ -170,9 +175,9 @@ export function InquiryForm({
             setTravellers(event.target.value);
             edited("travellers");
           }}
-          className="field field-icon [appearance:textfield] pr-24 [&::-webkit-inner-spin-button]:appearance-none"
+          className={`${fieldClass} [appearance:textfield] pr-24 [&::-webkit-inner-spin-button]:appearance-none`}
         />
-        <span className="absolute top-1.5 right-1.5 flex gap-1">
+        <span className={`absolute flex gap-1 ${compact ? "top-1 right-1 sm:top-1.5 sm:right-1.5" : "top-1.5 right-1.5"}`}>
           <button type="button" onClick={() => step(-1)} disabled={Number(travellers) <= 1} aria-label="One traveller fewer" className={stepButton}>
             <Minus size={17} aria-hidden="true" />
           </button>
@@ -184,7 +189,7 @@ export function InquiryForm({
       {/* Not shown: they tell us which page or package the inquiry came from. */}
       <input type="hidden" name="destination" value={defaultDestination} />
       <input type="hidden" name="package" value={defaultPackage} />
-      <Field id={`${uid}-message`} label="Message" icon={MessageSquareText} optional error={errors.message} className="sm:col-span-2">
+      <Field compact={compact} id={`${uid}-message`} label="Message" icon={MessageSquareText} optional error={errors.message} className={wide}>
         <textarea
           {...attrs("message")}
           rows={compact ? 2 : 4}
@@ -199,7 +204,7 @@ export function InquiryForm({
         </label>
       </div>
 
-      <div role="status" aria-live="polite" className="empty:hidden sm:col-span-2">
+      <div role="status" aria-live="polite" className={`empty:hidden ${wide}`}>
         {status === "failed" && (
           <div className="flex gap-2.5 rounded-[10px] bg-[#a4341f]/10 p-4 leading-snug">
             <CircleAlert size={20} className="shrink-0 text-[#a4341f]" aria-hidden="true" />
@@ -218,7 +223,7 @@ export function InquiryForm({
         )}
       </div>
 
-      <div className="sm:col-span-2">
+      <div className={wide}>
         <button type="submit" className="btn btn-primary min-h-12 w-full text-[1.0625rem]" disabled={status === "sending"}>
           {status === "sending" ? (
             <>
