@@ -73,9 +73,20 @@ export function Footer() {
         />
       </div>
       <div className="border-t border-white/15">
-        <div className="shell flex flex-wrap items-center justify-between gap-x-8 gap-y-2 py-5 pr-24 text-[0.95rem] text-white/80">
+        <div className="shell flex flex-wrap items-center justify-between gap-x-8 gap-y-2 py-5 pr-24 text-[1.0625rem] text-white/85 max-lg:flex-col max-lg:items-start">
           <p>
             © {new Date().getFullYear()} {siteConfig.name}
+          </p>
+          <p>
+            Created by{" "}
+            <a
+              href="https://deenxconsultancy.com/"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-block py-1 font-semibold text-gold-light underline-offset-4 hover:underline"
+            >
+              Deenx Consultancy
+            </a>
           </p>
           <ul className="flex flex-wrap gap-x-6 gap-y-1">
             {[
