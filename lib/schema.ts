@@ -78,7 +78,7 @@ export function destinationSchema(destination: Destination) {
   };
 }
 
-/** Prices are left out while they are indicative. */
+/** Prices are left out, as they are starting prices and not fixed offers. */
 export function tripSchema(tour: TourPackage) {
   return {
     "@context": "https://schema.org",

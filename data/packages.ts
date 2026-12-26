@@ -4,7 +4,7 @@ import { images } from "./images";
 /**
  * SAMPLE PACKAGES: edit freely.
  * - priceFrom is a sample starting price per person in INR. Replace it with your real price,
- *   then set pricing.isIndicative to false in lib/config.ts.
+ *   then remove isPriceSample from that package.
  * - Check the itinerary, inclusions and exclusions against what you actually sell.
  */
 
@@ -23,7 +23,7 @@ export const packages: TourPackage[] = [
     badge: "First visit",
     nights: 4,
     days: 5,
-    priceFrom: 16500,
+    priceFrom: 12000,
     image: images.classicTour,
     photos: [images.shikaraDusk, images.redGondola, images.pkgClassic],
     cardText: "The classic short route: a day on the lake, a day on the meadow and a night by the river.",
@@ -68,7 +68,7 @@ export const packages: TourPackage[] = [
     badge: "Family",
     nights: 5,
     days: 6,
-    priceFrom: 19500,
+    priceFrom: 15000,
     image: images.familyTour,
     photos: [images.redGondola, images.riverValley, images.pkgFamily],
     cardText: "Shorter drives, later starts and open meadows for children and grandparents alike.",
@@ -114,7 +114,7 @@ export const packages: TourPackage[] = [
     badge: "Couples",
     nights: 5,
     days: 6,
-    priceFrom: 23500,
+    priceFrom: 20000,
     image: images.honeymoonTour,
     photos: [images.shikaraDusk, images.meadowHotel, images.pkgHoneymoon],
     cardText: "A houseboat night, a stay on the Gulmarg meadow and private time in Pahalgam.",
@@ -156,7 +156,7 @@ export const packages: TourPackage[] = [
     badge: "Four valleys",
     nights: 5,
     days: 6,
-    priceFrom: 18500,
+    priceFrom: 13000,
     image: images.fiveNightTour,
     photos: [images.redGondola, images.riverValley, images.pkg5n],
     cardText: "Gulmarg, Sonmarg and Pahalgam from a Srinagar base, with a full day in each.",
@@ -194,7 +194,7 @@ export const packages: TourPackage[] = [
     badge: "Unhurried",
     nights: 6,
     days: 7,
-    priceFrom: 23000,
+    priceFrom: 18000,
     image: images.sixNightTour,
     photos: [images.shikaraDusk, images.redGondola, images.meadowHotel, images.riverValley, images.pkg6n],
     cardText: "The fuller valley circuit, with nights in Gulmarg and Pahalgam and a stop at Doodhpathri.",
@@ -233,7 +233,7 @@ export const packages: TourPackage[] = [
     badge: "Snow season",
     nights: 4,
     days: 5,
-    priceFrom: 19000,
+    priceFrom: 15000,
     image: images.snowCottage,
     photos: [images.pkgWinter, images.snowHotels, images.snowFamily, images.skier, images.snowValley],
     cardText: "Two nights up in snowy Gulmarg, then warm evenings back in Srinagar.",
@@ -271,6 +271,7 @@ export const packages: TourPackage[] = [
     nights: 6,
     days: 7,
     priceFrom: 26500,
+    isPriceSample: true,
     image: images.pkgNorth,
     cardText: "Log villages in Gurez and the open grassland of Bangus, for travellers who like quiet roads.",
     metaTitle: "North Kashmir Tour: Gurez & Bangus Valley, 7 Days",

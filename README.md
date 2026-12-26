@@ -29,7 +29,7 @@ New packages, destinations and blog posts get their own page, metadata and sitem
 
 1. **Logo:** in use at `public/images/logo.png` (square). `app/icon.png` and `app/apple-icon.png` are small copies for the browser tab and phone home screen. The registration number is in `registration` in `lib/config.ts`.
 2. **Hero photo:** the current one is `public/images/hero/dal-lake-winter.jpg`. To change it, add a landscape photo about 2400 px wide under a new name, then update `hero` and `heroAlt` in `lib/config.ts`. Keep the main subject to the right, as the headline sits on the left.
-3. **Prices:** the current prices are samples. Enter real ones in `data/packages.ts`, then set `pricing.isIndicative` to `false` in `lib/config.ts`.
+3. **Prices:** starting prices are in `data/packages.ts`. The North Kashmir price is still a sample: enter the real one and remove `isPriceSample` from that package.
 4. **Package details:** check that itineraries, inclusions and exclusions match what you sell.
 5. **Domain:** set `NEXT_PUBLIC_SITE_URL` (see below). **Until it is set, the site tells search engines not to index it.**
 6. **Legal pages:** add your payment and cancellation rules, and have both pages reviewed.

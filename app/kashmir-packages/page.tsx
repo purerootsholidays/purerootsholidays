@@ -34,9 +34,7 @@ export default function PackagesPage() {
         <Suspense fallback={<PackageGrid tours={cards} withCustomTrip />}>
           <PackageExplorer tours={cards} destinations={destinations.map((d) => ({ value: d.slug, label: d.name }))} />
         </Suspense>
-        {siteConfig.pricing.isIndicative && (
-          <p className="mt-8 text-sm text-ink-soft">{siteConfig.pricing.indicativeNote}</p>
-        )}
+        <p className="mt-8 text-sm text-ink-soft">{siteConfig.pricing.note}</p>
       </section>
     </>
   );

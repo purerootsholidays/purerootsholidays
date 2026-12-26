@@ -1,7 +1,6 @@
 import { Check, Clock } from "lucide-react";
 import Image from "next/image";
 import Link from "next/link";
-import { siteConfig } from "@/lib/config";
 import { formatDuration, formatPrice } from "@/lib/format";
 import type { TourPackage } from "@/lib/types";
 import { InquiryButton } from "./InquiryButton";
@@ -9,7 +8,7 @@ import { InquiryButton } from "./InquiryButton";
 /** Only what a card shows, so filters do not ship full itineraries to the browser. */
 export type PackageCardData = Pick<
   TourPackage,
-  "slug" | "title" | "badge" | "nights" | "days" | "priceFrom" | "image" | "cardText" | "highlights" | "destinations"
+  "slug" | "title" | "badge" | "nights" | "days" | "priceFrom" | "isPriceSample" | "image" | "cardText" | "highlights" | "destinations"
 > & { destinationNames: string[] };
 
 export function PackageCard({ tour }: { tour: PackageCardData }) {
@@ -68,7 +67,7 @@ export function PackageCard({ tour }: { tour: PackageCardData }) {
             {formatPrice(tour.priceFrom)}
           </span>
           <span className="mt-1 block text-sm text-ink-soft">
-            {siteConfig.pricing.isIndicative ? "per person, indicative" : "per person"}
+            {tour.isPriceSample ? "per person, indicative" : "per person"}
           </span>
         </p>
         <div className="relative z-10 flex grow justify-end gap-2">

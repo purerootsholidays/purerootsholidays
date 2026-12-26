@@ -107,7 +107,7 @@ export default async function PackagePage({ params }: PageProps<"/kashmir-packag
               <span className="text-ink-soft">From</span>{" "}
               <span className="font-display text-[1.9rem] leading-none text-forest">{formatPrice(tour.priceFrom)}</span>
               <span className="mt-1 block text-sm text-ink-soft">
-                per person{siteConfig.pricing.isIndicative && ", indicative"}
+                per person{tour.isPriceSample && ", indicative"}
               </span>
             </p>
             <InquiryButton packageTitle={tour.title} href="#inquiry" />
@@ -138,7 +138,7 @@ export default async function PackagePage({ params }: PageProps<"/kashmir-packag
                   <span className="text-white/85">From</span>
                   <span className="font-display text-[2.1rem] leading-none">{formatPrice(tour.priceFrom)}</span>
                 </p>
-                <p className="mt-1.5 leading-snug text-white/90">per person, twin sharing</p>
+                <p className="mt-1.5 leading-snug text-white/90">per person, twin sharing{tour.isPriceSample && ", indicative"}</p>
               </div>
               <div className="p-5">
                 <h3 className="font-sans text-base font-semibold">Where you sleep</h3>
@@ -159,9 +159,7 @@ export default async function PackagePage({ params }: PageProps<"/kashmir-packag
                     <Phone size={17} aria-hidden="true" /> Call us
                   </a>
                 </div>
-                {siteConfig.pricing.isIndicative && (
-                  <p className="mt-3.5 text-sm leading-snug text-ink-soft">{siteConfig.pricing.indicativeNote}</p>
-                )}
+                <p className="mt-3.5 text-sm leading-snug text-ink-soft">{siteConfig.pricing.note}</p>
               </div>
             </div>
           </aside>

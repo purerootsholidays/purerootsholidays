@@ -49,6 +49,8 @@ export type TourPackage = {
   days: number;
   /** Starting price per person in INR. */
   priceFrom: number;
+  /** True while the price is a sample. The website then marks it "indicative". */
+  isPriceSample?: boolean;
   image: SiteImage;
   /** Extra photos for the package page. */
   photos?: SiteImage[];

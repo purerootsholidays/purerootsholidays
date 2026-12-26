@@ -55,9 +55,7 @@ export const siteConfig = {
 
   pricing: {
     currency: "INR",
-    /** Set to false once real prices are in data/packages.ts. */
-    isIndicative: true,
-    indicativeNote: "Indicative price. Your final quote depends on dates, hotels and group size.",
+    note: "Starting prices. Your final quote depends on dates, hotels and group size.",
   },
 
   integrations: {
