@@ -1,0 +1,407 @@
+import type { Destination } from "@/lib/types";
+import { images } from "./images";
+
+export const destinations: Destination[] = [
+  {
+    slug: "srinagar",
+    name: "Srinagar",
+    altitude: 1585,
+    fromSrinagar: "Arrival city",
+    bestMonths: "April to October",
+    heading: "Srinagar: lakes, gardens and the old city",
+    cardText: "Dal Lake shikaras, Mughal gardens and a riverside old city of wooden shrines.",
+    metaTitle: "Srinagar Travel Guide: Dal Lake, Mughal Gardens & Tours",
+    metaDescription:
+      "Plan a Srinagar visit: Dal and Nigeen lakes, Mughal gardens, old city shrines, houseboat stays, best months, how to reach and tour packages.",
+    image: images.srinagar,
+    intro:
+      "Most Kashmir holidays begin on the water in Srinagar. The city sits around Dal and Nigeen lakes, with the Zabarwan hills behind it and the Jhelum running through its old quarters.",
+    overview: [
+      "Srinagar is the summer capital of Jammu & Kashmir and the valley's main arrival point. It works well as a base: Gulmarg, Pahalgam, Sonmarg and Doodhpathri can all be reached by road from here on a day trip.",
+      "Give the city itself at least one full day. Mornings are best for the lake, when the light is soft and the vegetable sellers are still trading by boat. Afternoons suit the terraced gardens on the eastern shore, and the lanes around Khanqah-e-Moula and Jamia Masjid reward a slow walk.",
+    ],
+    seasons: [
+      { period: "March to May", text: "Almond blossom, then the tulip garden, which usually opens for a few weeks from late March." },
+      { period: "June to August", text: "Warm days, green gardens and the busiest weeks on the lake." },
+      { period: "September to November", text: "Clear air, saffron fields at Pampore and chinar trees turning red by late October." },
+      { period: "December to February", text: "Cold and quiet, with snow possible in the city and parts of Dal Lake sometimes freezing over." },
+    ],
+    attractions: [
+      { name: "Dal Lake", text: "Shikara routes pass floating gardens, lotus beds and the houseboat rows near Boulevard Road." },
+      { name: "Nishat and Shalimar Bagh", text: "Mughal gardens laid out in terraces, with water channels running down towards the lake." },
+      { name: "Shankaracharya Temple", text: "A hilltop stone temple with the widest view over the city and Dal Lake." },
+      { name: "Khanqah-e-Moula", text: "A shrine on the Jhelum known for its papier-mâché and carved woodwork." },
+      { name: "Indira Gandhi Memorial Tulip Garden", text: "Terraces of tulips below the Zabarwan range, open for a short spring season." },
+      { name: "Pari Mahal", text: "A terraced garden above Chashma Shahi, best near sunset." },
+    ],
+    thingsToDo: [
+      "Take an early shikara ride to the floating vegetable market",
+      "Spend one night on a houseboat on Dal or Nigeen Lake",
+      "Walk the old city between Jamia Masjid and Zaina Kadal",
+      "Watch papier-mâché and pashmina being made by local artisans",
+      "Try a wazwan meal, or noon chai with fresh bread from a kandur",
+    ],
+    howToReach: [
+      { mode: "air", text: "Srinagar International Airport is about 12 km from the city centre, with regular flights from Delhi and other Indian cities." },
+      { mode: "rail", text: "Trains run between Katra and Srinagar, and the valley line links Srinagar with Baramulla and Banihal." },
+      { mode: "road", text: "The Jammu to Srinagar highway is roughly 250 km. Weather and road works can slow it, so keep the day free." },
+    ],
+    tips: [
+      "Agree the shikara route and time before you step in.",
+      "Cover your head and shoulders when visiting shrines and mosques.",
+      "Prepaid SIM cards from outside Jammu & Kashmir usually do not work here. Carry a postpaid connection.",
+      "Reach the airport early on departure day, as there are several security checks.",
+    ],
+    faqs: [
+      { question: "How many days do I need in Srinagar?", answer: "Two nights is comfortable: one day for the lake and Mughal gardens, and part of another for the old city. If you are also using Srinagar as a base for day trips, plan three or four nights." },
+      { question: "Should I stay in a houseboat or a hotel?", answer: "Many travellers do one night on a houseboat and the rest in a hotel. A houseboat is about the setting and the quiet, while a hotel is easier for early starts, heavy luggage and winter heating." },
+      { question: "When does the Srinagar tulip garden open?", answer: "It usually opens in late March and stays open for around three to four weeks, depending on the weather. Dates are announced each year, so confirm before you book flights around it." },
+    ],
+  },
+  {
+    slug: "gulmarg",
+    name: "Gulmarg",
+    altitude: 2650,
+    fromSrinagar: "About 50 km, 1.5 to 2 hours",
+    bestMonths: "May to September, December to March for snow",
+    heading: "Gulmarg: summer meadow, winter ski slopes",
+    cardText: "A high meadow ringed by pines, with a cable car climbing towards Apharwat.",
+    metaTitle: "Gulmarg Travel Guide: Gondola, Snow, Meadows & Tours",
+    metaDescription:
+      "Visit Gulmarg in Baramulla district: gondola phases, skiing and snow season, summer meadow walks, how to reach from Srinagar and packages.",
+    image: images.gulmarg,
+    cardImage: images.redGondola,
+    intro:
+      "Gulmarg is a bowl-shaped meadow in our home district of Baramulla. It is green and full of wildflowers in summer, and one of India's best-known ski areas once the snow settles.",
+    overview: [
+      "The road climbs from Tangmarg through pine forest and opens suddenly onto the meadow. From there the Gulmarg Gondola rises in two stages, first to Kongdoori and then to the slopes of Apharwat, where snow often lingers into early summer.",
+      "A day trip from Srinagar covers the gondola and a short walk. Staying a night gives you the meadow in the early morning and evening, when the day visitors have gone.",
+    ],
+    seasons: [
+      { period: "April to June", text: "Snow retreats up the mountain and the meadow turns green. Pleasant days, cold nights." },
+      { period: "July to September", text: "Wildflowers, walking weather and occasional afternoon rain." },
+      { period: "October and November", text: "Crisp, clear and quiet, with fewer visitors." },
+      { period: "December to March", text: "Main snow season for skiing, snowboarding and sledging. January and February are usually the most reliable." },
+    ],
+    attractions: [
+      { name: "Gulmarg Gondola", text: "A two-stage cable car to Kongdoori and on towards Apharwat at around 3,950 m." },
+      { name: "Kongdoori", text: "The mid-station bowl, with beginner snow slopes in winter and short walks in summer." },
+      { name: "St Mary's Church", text: "A small stone church from the colonial period, set alone on the meadow." },
+      { name: "Maharani Temple", text: "A hillock temple dedicated to Shiva, visible from most of Gulmarg." },
+      { name: "Alpather Lake", text: "A high-altitude lake beyond Apharwat, frozen for much of the year and reached on foot in late summer." },
+      { name: "Baba Reshi Shrine", text: "A respected Sufi shrine in the forest below Gulmarg." },
+    ],
+    thingsToDo: [
+      "Ride the gondola on a clear morning",
+      "Take a beginner ski lesson with a registered instructor",
+      "Walk the forest path around the outer edge of the meadow",
+      "Play or simply walk one of the highest golf courses in the world",
+      "Photograph Nanga Parbat from the upper slopes on a very clear day",
+    ],
+    howToReach: [
+      { mode: "air", text: "Srinagar airport is the nearest, about 1.5 to 2 hours away by car." },
+      { mode: "rail", text: "Baramulla and Srinagar are the nearest useful stations, followed by a drive via Tangmarg." },
+      { mode: "road", text: "The route runs through Tangmarg. After heavy snow, vehicles need chains or you change to a local 4x4 for the last climb." },
+    ],
+    tips: [
+      "Buy gondola tickets online in advance from the official Jammu & Kashmir Cable Car Corporation site. Popular dates sell out.",
+      "The upper gondola stage closes in high wind or poor visibility, so keep a flexible day if it matters to you.",
+      "Boots and heavy coats can be hired in Tangmarg if you do not own winter clothing.",
+      "Agree prices for ponies, sledges and guides before you start.",
+    ],
+    faqs: [
+      { question: "Can we visit Gulmarg as a day trip from Srinagar?", answer: "Yes. It is about 50 km each way. Leave early, particularly in winter or if you have a gondola slot, because the last stretch can be slow." },
+      { question: "When is there snow in Gulmarg?", answer: "Snow usually falls from December to March, with January and February the most dependable. Patches often remain near the upper gondola station into May or June, but this changes every year." },
+      { question: "Is the second stage of the gondola suitable for everyone?", answer: "It reaches roughly 3,950 m, where the air is thin and it is cold even in summer. People with heart or breathing conditions, and families with very young children, should ask a doctor first or stay at the Kongdoori level." },
+    ],
+  },
+  {
+    slug: "pahalgam",
+    name: "Pahalgam",
+    altitude: 2200,
+    fromSrinagar: "About 90 km, 2.5 to 3 hours",
+    bestMonths: "April to October",
+    heading: "Pahalgam: river valleys and pine forest",
+    cardText: "The Lidder river, pine slopes and the side valleys of Aru, Betaab and Chandanwari.",
+    metaTitle: "Pahalgam Travel Guide: Betaab, Aru, Lidder & Tours",
+    metaDescription:
+      "Discover Pahalgam in Kashmir: Lidder river walks, Betaab and Aru valleys, Chandanwari, best season, road route from Srinagar and packages.",
+    image: images.pahalgam,
+    cardImage: images.pahalgamCard,
+    intro:
+      "Pahalgam stands where two mountain streams meet to form the main Lidder river. It is a place to slow down, with forest walks, riverside picnics and quiet side valleys close by.",
+    overview: [
+      "The drive from Srinagar is part of the visit. It passes the saffron fields of Pampore, the cricket-bat workshops around Sangam and, with a short detour, the ruined temple at Awantipora.",
+      "In town, local union taxis take visitors to Betaab Valley, Aru and Chandanwari. We suggest at least one night here, so that you have an unhurried afternoon by the river as well as a morning in the valleys.",
+    ],
+    seasons: [
+      { period: "April and May", text: "Fresh green slopes, orchards in blossom lower down, and a fast, cold river." },
+      { period: "June to August", text: "The main family season. The Amarnath Yatra also uses Pahalgam as a base in these months." },
+      { period: "September to November", text: "Dry, golden and calm, with the best light of the year." },
+      { period: "December to February", text: "Snow-covered and peaceful, though some side valleys may be closed." },
+    ],
+    attractions: [
+      { name: "Betaab Valley", text: "A broad green valley with the river running through it, around 7 km from town." },
+      { name: "Aru Valley", text: "A small village and meadow about 12 km away, and the start of longer treks." },
+      { name: "Chandanwari", text: "A riverside spot on the Amarnath route, where snow can last into early summer." },
+      { name: "Lidder riverside", text: "Parks and walking paths along clear, fast water below the pine slopes." },
+      { name: "Mamal Temple", text: "A small, very old stone Shiva temple above the river." },
+      { name: "Martand Sun Temple", text: "Impressive 8th-century ruins near Mattan, an easy stop on the drive." },
+    ],
+    thingsToDo: [
+      "Visit Betaab, Aru and Chandanwari by local taxi",
+      "Walk the riverside in the early morning",
+      "Ride a pony on one of the open forest trails",
+      "Try trout from the Lidder at a local restaurant",
+      "Stop for kahwa and saffron at Pampore on the way",
+    ],
+    howToReach: [
+      { mode: "air", text: "Fly to Srinagar, then allow about 2.5 to 3 hours by road." },
+      { mode: "rail", text: "Anantnag is the closest station on the valley line, about 45 km from Pahalgam." },
+      { mode: "road", text: "Drive via Awantipora, Bijbehara and Anantnag. The final hour follows the Lidder river." },
+    ],
+    tips: [
+      "Outside vehicles are not normally allowed to Betaab, Aru and Chandanwari, so budget for a local union taxi.",
+      "Some viewpoints, including Baisaran meadow, can be closed by the authorities. Ask us what is open for your dates.",
+      "During the Amarnath Yatra, book hotels early and expect traffic controls.",
+      "Do not enter the river, even where it looks shallow. The current is strong.",
+    ],
+    faqs: [
+      { question: "Is one day enough for Pahalgam?", answer: "A day trip is possible but means five to six hours in the car. One night, or two if you want to walk in Aru, makes the visit far more relaxed." },
+      { question: "Can our own cab go to Betaab and Aru valleys?", answer: "Usually not. These routes are served by the local taxi union from Pahalgam. Rates are displayed at the stand, and we will tell you whether this cost is part of your quote." },
+      { question: "Is Pahalgam suitable for parents and young children?", answer: "Yes. The altitude is moderate, the parks are easy to walk in and most sights are reached by car. Pony trails are steeper, so older travellers may prefer the taxi route." },
+    ],
+  },
+  {
+    slug: "sonmarg",
+    name: "Sonmarg",
+    altitude: 2730,
+    fromSrinagar: "About 80 km, 2 to 2.5 hours",
+    bestMonths: "May to October",
+    heading: "Sonmarg: glaciers above the Sindh river",
+    cardText: "Glacier views, the Sindh river and the last big meadow before Zoji La.",
+    metaTitle: "Sonmarg Travel Guide: Thajiwas Glacier, Season & Tours",
+    metaDescription:
+      "See Sonmarg, Kashmir: Thajiwas Glacier, Sindh river, Zero Point trips, best months, tunnel access, travel tips and tour packages from Srinagar.",
+    image: images.sonmarg,
+    cardImage: images.sonmargCard,
+    intro:
+      "Sonmarg means meadow of gold. It lies high in the Sindh valley with glaciers hanging above it, and it is the last major stop in Kashmir before the road crosses Zoji La to Ladakh.",
+    overview: [
+      "The road from Srinagar follows the Sindh river through Kangan and Gund, passing walnut trees, rice fields and then steep pine slopes. The scenery alone justifies the day.",
+      "Thajiwas Glacier is the usual goal, reached on foot or by pony from the edge of the meadow. Those with more time can continue by local vehicle towards Zoji La and Zero Point, where snow lasts longest.",
+    ],
+    seasons: [
+      { period: "April and May", text: "Deep snow near the glacier and a green valley below." },
+      { period: "June to August", text: "The best walking months, and the start of the high lake treks. The Baltal route of the Amarnath Yatra adds traffic." },
+      { period: "September and October", text: "Golden grass, blue skies and cold nights." },
+      { period: "November to March", text: "Heavy snow. The Sonamarg tunnel has improved winter access, but services are limited and conditions change quickly." },
+    ],
+    attractions: [
+      { name: "Thajiwas Glacier", text: "A glacier a few kilometres from the meadow, with streams and snow patches in early summer." },
+      { name: "Sindh river", text: "Cold, clear water beside the road, good for picnics and photographs." },
+      { name: "Zoji La and Zero Point", text: "The high pass towards Drass, visited by local vehicle when the road is open." },
+      { name: "Baltal", text: "A valley at the foot of Zoji La, used as a base for the Amarnath pilgrimage." },
+      { name: "Nilagrad", text: "A stream near Baltal with reddish water, known locally for its healing reputation." },
+      { name: "Kashmir Great Lakes trailhead", text: "Nearby Shitkadi is the starting point for one of the region's best-known treks." },
+    ],
+    thingsToDo: [
+      "Walk or ride to the Thajiwas Glacier viewpoint",
+      "Picnic beside the Sindh river",
+      "Take a local 4x4 towards Zero Point in season",
+      "Camp under clear skies in summer",
+      "Start a guided multi-day lake trek between July and September",
+    ],
+    howToReach: [
+      { mode: "air", text: "Srinagar airport is about 90 to 95 km away. Allow around three hours." },
+      { mode: "rail", text: "Srinagar is the nearest practical station, with the rest of the journey by road." },
+      { mode: "road", text: "Take the Srinagar to Leh highway through Ganderbal, Kangan and Gund, then the Sonamarg tunnel." },
+    ],
+    tips: [
+      "Local vehicles are used for Zero Point. Settle the price and waiting time first.",
+      "Carry a windproof layer even in July.",
+      "Walk to Thajiwas early, before the paths fill up.",
+      "Check the road status if you plan to continue to Drass, Kargil or Leh.",
+    ],
+    faqs: [
+      { question: "Can I see snow in Sonmarg in summer?", answer: "Usually yes in May and June, near Thajiwas Glacier or higher up towards Zero Point. By August the remaining snow is old, patchy and further away." },
+      { question: "Should I stay overnight in Sonmarg?", answer: "A day trip from Srinagar is enough for the glacier. Stay a night if you enjoy walking, want evening light on the peaks, or are driving on to Kargil and Leh." },
+      { question: "Is Sonmarg open in winter?", answer: "The Sonamarg tunnel, opened in January 2025, avoids the avalanche-prone stretch below the town and makes winter visits more practical. Heavy snowfall can still close roads and hotels, so check with us before planning." },
+    ],
+  },
+  {
+    slug: "doodhpathri",
+    name: "Doodhpathri",
+    altitude: 2730,
+    fromSrinagar: "About 42 km, 1.5 to 2 hours",
+    bestMonths: "May to October",
+    heading: "Doodhpathri: the quiet valley of milk",
+    cardText: "Rolling meadows, pine woods and a white-foamed stream in Budgam district.",
+    metaTitle: "Doodhpathri Travel Guide: Meadows, Day Trip & Packages",
+    metaDescription:
+      "Plan a Doodhpathri day trip from Srinagar: Shaliganga stream, rolling meadows, Tangnar, best months, road access, family tips and packages.",
+    image: images.doodhpathri,
+    cardImage: images.doodhpathriCard,
+    intro:
+      "Doodhpathri, often translated as the valley of milk, is a series of soft green meadows in Budgam district. The name is linked to its fast streams, which look white as they run over the stones.",
+    overview: [
+      "This is one of the easiest places to feel the open countryside without a long drive. The slopes are gentle, the pines stand back from the grass, and herding families bring their animals up for the summer.",
+      "There are no large sights to tick off. Come for a picnic, a slow walk to the Shaliganga stream and a glass of tea with maize bread from a local stall.",
+    ],
+    seasons: [
+      { period: "April and May", text: "Snow melts and small flowers appear. The ground can be wet." },
+      { period: "June to August", text: "Bright green meadows and cool air, ideal for families escaping the heat." },
+      { period: "September and October", text: "Quieter weekdays, dry paths and warm colours." },
+      { period: "November to March", text: "Snowbound and very cold. Access depends on road clearance." },
+    ],
+    attractions: [
+      { name: "Shaliganga stream", text: "A cold, clear mountain stream and the valley's most popular place to sit." },
+      { name: "Tangnar", text: "A forested stop on the approach, with pine trees and small streams." },
+      { name: "Main meadow", text: "Wide, sloping grassland with room for children to run." },
+      { name: "Mujpathri", text: "A quieter hamlet and meadow beyond the main area." },
+      { name: "Palmaidan", text: "Open grazing ground where herders gather in summer." },
+    ],
+    thingsToDo: [
+      "Picnic beside the Shaliganga",
+      "Take a gentle meadow walk with children or parents",
+      "Try maize bread and salt tea at a local stall",
+      "Ride a pony between the meadow and the stream",
+      "Photograph the meadows in late afternoon light",
+    ],
+    howToReach: [
+      { mode: "air", text: "Srinagar airport is the closest, and lies on the same side of the city." },
+      { mode: "rail", text: "Budgam and Srinagar are the nearest stations on the valley line." },
+      { mode: "road", text: "Drive via Budgam and Khan Sahib. The last section is a winding hill road." },
+    ],
+    tips: [
+      "Accommodation is limited, so most people visit for the day and sleep in Srinagar.",
+      "Access can be restricted at short notice. We confirm it is open before finalising your day.",
+      "Carry cash, as card payments and mobile signal are not dependable.",
+      "Take your litter back with you. The meadows have very few bins.",
+    ],
+    faqs: [
+      { question: "Is Doodhpathri worth visiting if I am already seeing Gulmarg?", answer: "Yes, if you like quiet places. Gulmarg has the gondola and more activity, while Doodhpathri is about open meadow, water and an unhurried picnic." },
+      { question: "Is Doodhpathri good for elderly travellers?", answer: "It suits them well. The drive is short and the main meadow is close to the parking area. The path to the stream slopes, so good shoes and an arm to hold are useful." },
+      { question: "Can we stay overnight in Doodhpathri?", answer: "There are a few tourist huts and seasonal options, but choice is limited. We normally plan it as a day trip from Srinagar." },
+    ],
+  },
+  {
+    slug: "gurez-valley",
+    name: "Gurez Valley",
+    altitude: 2400,
+    fromSrinagar: "About 125 km, 6 hours or more",
+    bestMonths: "June to September",
+    heading: "Gurez Valley: log villages beyond Razdan Pass",
+    cardText: "Log-house villages, the Kishanganga river and the pyramid of Habba Khatoon.",
+    metaTitle: "Gurez Valley Travel Guide: Dawar, Habba Khatoon & Tours",
+    metaDescription:
+      "Travel to Gurez Valley in north Kashmir: Dawar, Habba Khatoon peak, Razdan Pass road, ID checks, best months, stays and tour packages.",
+    image: images.gurez,
+    cardImage: images.gurezCard,
+    intro:
+      "Gurez is a remote valley in Bandipora district, close to the Line of Control. The Kishanganga river runs past villages built of logs, home to the Dard-Shin community and the Shina language.",
+    overview: [
+      "The journey is long and beautiful. The road climbs from Wular Lake over Razdan Pass at about 3,500 m, then drops through forest to Dawar, the main town, under the pyramid-shaped peak of Habba Khatoon.",
+      "Gurez is for travellers who prefer simple rooms, long views and conversation over facilities. Two nights is the minimum we suggest, since the drive takes most of a day each way.",
+    ],
+    seasons: [
+      { period: "May and June", text: "The pass usually opens in spring. Streams are full and the hills are fresh." },
+      { period: "July and August", text: "The warmest weeks, with potato fields and wildflowers in bloom." },
+      { period: "September and October", text: "Harvest time, clear skies and cold evenings." },
+      { period: "November to April", text: "Snow closes Razdan Pass for long periods. We do not plan holidays in these months." },
+    ],
+    attractions: [
+      { name: "Habba Khatoon peak", text: "A striking triangular mountain named after the 16th-century Kashmiri poet, with a spring at its base." },
+      { name: "Dawar", text: "The main town, with guesthouses, a small market and river views." },
+      { name: "Razdan Pass", text: "The high point of the road, looking back towards Wular and out to distant ranges." },
+      { name: "Tulail Valley", text: "A further, quieter valley of wooden villages east of Dawar." },
+      { name: "Kishanganga river", text: "The blue-green river that shapes the whole valley." },
+      { name: "Wular Lake", text: "One of Asia's larger freshwater lakes, passed on the way via Bandipora." },
+    ],
+    thingsToDo: [
+      "Walk to the spring below Habba Khatoon",
+      "Visit log-house villages with a local host",
+      "Drive on to Tulail if permissions and road conditions allow",
+      "Photograph the night sky, away from city lights",
+      "Taste local potatoes, beans and trout",
+    ],
+    howToReach: [
+      { mode: "air", text: "Fly to Srinagar and stay the night before the drive." },
+      { mode: "rail", text: "Take the valley line to Sopore or Srinagar, then continue by road via Bandipora." },
+      { mode: "road", text: "Srinagar to Bandipora, over Razdan Pass, then down to Dawar. A high-clearance vehicle is recommended." },
+    ],
+    tips: [
+      "Carry original government photo ID for everyone. There are several checkpoints, and entry rules can change.",
+      "Foreign nationals should ask about permissions well before travelling.",
+      "Expect limited mobile signal, and carry cash for the whole stay.",
+      "Never photograph military posts, bridges or personnel.",
+      "Keep a spare day in your plan in case the pass closes.",
+    ],
+    faqs: [
+      { question: "Do I need a permit for Gurez Valley?", answer: "Indian visitors generally need valid original photo ID, which is checked and recorded on the way. Rules for border areas can change and are different for foreign nationals, so we confirm the current position before you travel." },
+      { question: "How difficult is the road to Gurez?", answer: "It is a mountain road with many bends, a high pass and some rough sections. It is manageable in a suitable vehicle with an experienced hill driver, but it is tiring for people who get car-sick." },
+      { question: "What kind of accommodation is available?", answer: "Mostly guesthouses, homestays, tourist huts and seasonal camps around Dawar. Rooms are clean and simple. Hot water and electricity may be limited to certain hours." },
+    ],
+  },
+  {
+    slug: "bangus-valley",
+    name: "Bangus Valley",
+    altitude: 3000,
+    fromSrinagar: "About 110 km, 5 hours or more",
+    bestMonths: "June to September",
+    heading: "Bangus Valley: wild grassland in the north",
+    cardText: "A vast, little-visited high grassland in Kupwara, edged by dense forest.",
+    metaTitle: "Bangus Valley Travel Guide: Route, Season & Tours",
+    metaDescription:
+      "Explore Bangus Valley in Kupwara: high grassland, forest and streams, route via Handwara, camping, access rules, best months and packages.",
+    image: images.bangus,
+    cardImage: images.bangusCard,
+    intro:
+      "Bangus is a high grassland in Kupwara district, in the north-west of the valley. There is no town here, only open meadow, forest edge, streams and the summer huts of herding families.",
+    overview: [
+      "The valley has a larger bowl, known as Bodh Bangus, and a smaller one called Lokut Bangus. Both are surrounded by slopes of fir and pine, and both feel much further from the city than the distance suggests.",
+      "Facilities are minimal, which is the point. Bangus suits people who are happy with a rough final road, a picnic lunch and very few other visitors. It pairs naturally with Lolab Valley, or with a longer north Kashmir trip that includes Gurez.",
+    ],
+    seasons: [
+      { period: "May and June", text: "Snow clears and the road becomes passable. Expect mud in places." },
+      { period: "July and August", text: "Full green meadow, flowers and grazing herds. Showers are common." },
+      { period: "September", text: "Drier days, golden grass and cold nights. A favourite month for photographs." },
+      { period: "October to April", text: "Early snow and closed roads. Not suitable for a regular holiday." },
+    ],
+    attractions: [
+      { name: "Bodh Bangus", text: "The main bowl of grassland, broad enough to walk in for hours." },
+      { name: "Lokut Bangus", text: "The smaller, more enclosed meadow nearby." },
+      { name: "Forest edge", text: "Fir and pine slopes with good birdwatching in the early morning." },
+      { name: "Lolab Valley", text: "Orchards, springs and wooden houses, visited on the same trip." },
+      { name: "Herders' huts", text: "Seasonal kothas used by Gujjar and Bakarwal families in summer." },
+    ],
+    thingsToDo: [
+      "Walk across the open grassland",
+      "Camp with a local team, where permitted",
+      "Watch birds along the forest line",
+      "Picnic beside a meadow stream",
+      "Combine the trip with Lolab Valley",
+    ],
+    howToReach: [
+      { mode: "air", text: "Fly to Srinagar, then travel north. Breaking the journey around Baramulla or Handwara helps." },
+      { mode: "rail", text: "Baramulla is the last station on the valley line and the best railhead for Bangus." },
+      { mode: "road", text: "Drive through Baramulla or Sopore to Handwara, then up a hill road that is unpaved in parts." },
+    ],
+    tips: [
+      "Carry original photo ID. This is a border district and vehicles may be checked.",
+      "Take food, water, warm layers and rain protection, as there are no regular shops.",
+      "Mobile coverage is weak or absent in the meadow.",
+      "Ask us about access before fixing dates, since roads and local rules change.",
+    ],
+    faqs: [
+      { question: "Can Bangus Valley be visited in one day?", answer: "It is possible from Baramulla, Handwara or Kupwara with an early start. From Srinagar it makes a very long day, so we recommend a night in north Kashmir on the way." },
+      { question: "Are there hotels in Bangus Valley?", answer: "There are no regular hotels in the meadow. Travellers normally stay in Handwara, Kupwara or Lolab, or join an organised camp in the summer months where it is allowed." },
+      { question: "Which vehicle do I need for Bangus?", answer: "A high-clearance vehicle with an experienced local driver is best. The upper road is uneven, and gets slippery after rain." },
+    ],
+  },
+];
+
+export const getDestination = (slug: string) => destinations.find((d) => d.slug === slug);
+
+export const destinationNames = (slugs: string[]) =>
+  slugs.map((slug) => getDestination(slug)?.name).filter((name): name is string => Boolean(name));
